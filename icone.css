@@ -1,0 +1,37 @@
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Icône flottante du chatbot */
+    .chatbot-icon {
+      position: fixed;
+      bottom: 20px;
+      right: 90px;
+      background: #007bff;
+      color: #fff;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      z-index: 1000;
+    }
+
+    /* Conteneur de l’iframe */
+    .chatbot-frame {
+      position: fixed;
+      bottom: 90px;
+      right: 20px;
+      width: 350px;
+      height: 500px;
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      display: none; /* masqué par défaut */
+      z-index: 999;
+    }
