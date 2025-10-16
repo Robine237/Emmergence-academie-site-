@@ -1,7 +1,5 @@
 
-    body {
-      font-family: Arial, sans-serif;
-    }
+    
 
     /* Icône flottante du chatbot */
     .chatbot-icon {
@@ -34,4 +32,14 @@
       box-shadow: 0 4px 20px rgba(0,0,0,0.3);
       display: none; /* masqué par défaut */
       z-index: 999;
+    }
+
+    @media screen {
+      .chatbot-icon {
+        right: 90px; /* Ajustement pour les écrans plus petits */
+      }
+
+      .chatbot-frame {
+        width: 350px; /* Ajustement pour les écrans plus petits */
+      }
     }

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Préparations aux Concours - Emergence Académique</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="icone.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
@@ -24,9 +25,7 @@
                 <li class="nav-item">
                     <a href="cours-repetition.html" class="nav-link">Cours de répétition</a>
                 </li>
-                <li class="nav-item">
-                    <a href="prepas-probatoire.html" class="nav-link">Prépas probatoire</a>
-                </li>
+                
                 <li class="nav-item">
                     <a href="contact.html" class="nav-link">Nous contacter</a>
                 </li>
@@ -112,7 +111,7 @@
             <section class="concours-section">
                 <div class="concours-header">
                     <div class="concours-image">
-                        <img src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Ingénierie">
+                        <img src="Image/OIP (1).webp" alt="Ingénierie">
                     </div>
                     <div class="concours-title">
                         <h2><i class="fas fa-cogs"></i> Concours d'Ingénierie</h2>
@@ -161,7 +160,7 @@
             <section class="concours-section">
                 <div class="concours-header">
                     <div class="concours-image">
-                        <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Management">
+                        <img src="Image/OIP (2).webp" alt="Management">
                     </div>
                     <div class="concours-title">
                         <h2><i class="fas fa-chart-line"></i> Concours de Management et Gestion</h2>
@@ -209,7 +208,7 @@
             <section class="concours-section">
                 <div class="concours-header">
                     <div class="concours-image">
-                        <img src="https://images.pexels.com/photos/5212317/pexels-photo-5212317.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Enseignement">
+                        <img src="Image/img.jpg" alt="Enseignement">
                     </div>
                     <div class="concours-title">
                         <h2><i class="fas fa-chalkboard-teacher"></i> Concours d'Enseignement</h2>
@@ -265,6 +264,26 @@
                         </a>
                     </div>
                 </div>
+            </section>
+
+            <section>
+                <div class="chatbot-icon" id="chatbotBtn">💬</div>
+
+                <!-- Iframe du chatbot -->
+                <iframe class="chatbot-frame" id="chatbotFrame" src="https://simplex-saas-f6fuacd2hjgeedg5.eastus-01.azurewebsites.net/pages/iframe-chat/9710faf8-2e44-42b3-8096-b2edbc1655f9"></iframe>
+
+                <script>
+                  const btn = document.getElementById("chatbotBtn");
+                  const frame = document.getElementById("chatbotFrame");
+
+                  btn.addEventListener("click", () => {
+                    if (frame.style.display === "none" || frame.style.display === "") {
+                  frame.style.display = "block"; // ouvrir
+                    } else {
+                    frame.style.display = "none";  // fermer
+                   }
+                  });
+                </script>
             </section>
         </div>
     </main>

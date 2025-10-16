@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Emergence Académique - Préparations aux Concours Cameroun</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="icone.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-     <link rel="stylesheet" href="icone.css">
 </head>
 <body>
     <!-- Navigation -->
@@ -25,9 +25,7 @@
                 <li class="nav-item">
                     <a href="cours-repetition.html" class="nav-link">Cours de répétition</a>
                 </li>
-                <li class="nav-item">
-                    <a href="prepas-probatoire.html" class="nav-link">Prépas probatoire</a>
-                </li>
+                
                 <li class="nav-item">
                     <a href="contact.html" class="nav-link">Nous contacter</a>
                 </li>
@@ -46,7 +44,7 @@
         <div class="hero-content">
             <div class="container">
                 <h1 class="hero-title fade-in">Réussissez vos concours avec <span class="text-accent">Emergence Académique</span></h1>
-                <p class="hero-subtitle fade-in-delay">Votre partenaire de confiance pour les préparations aux concours du Cameroun, les prépas probatoires et les cours de répétition</p>
+                <p class="hero-subtitle fade-in-delay"><span class="couleur">Votre partenaire de confiance pour les préparations aux concours du Cameroun et pour vos cours de répétition</span></p>
                 <div class="hero-buttons fade-in-delay-2">
                     <a href="contact.html" class="btn btn-primary">
                         <i class="fas fa-phone"></i> Nous contacter
@@ -72,7 +70,7 @@
                         <i class="fas fa-university"></i>
                     </div>
                     <div class="card-image">
-                        <img src="https://images.pexels.com/photos/5212317/pexels-photo-5212317.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Préparations concours">
+                        <img src="Image/WhatsApp Image 2025-09-24 at 18.06.49.jpeg" alt="Préparations concours">
                     </div>
                     <div class="card-content">
                         <h3>Préparations aux Concours</h3>
@@ -94,7 +92,7 @@
                         <i class="fas fa-chalkboard-teacher"></i>
                     </div>
                     <div class="card-image">
-                        <img src="https://images.pexels.com/photos/5212345/pexels-photo-5212345.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Cours de répétition">
+                        <img src="Image/WhatsApp Image 2025-09-24 at 18.06.46.jpeg" alt="Cours de répétition">
                     </div>
                     <div class="card-content">
                         <h3>Cours de Répétition</h3>
@@ -110,27 +108,6 @@
                     </div>
                 </div>
 
-                <!-- Prépas probatoire -->
-                <div class="programme-card" onclick="location.href='prepas-probatoire.html'">
-                    <div class="card-icon">
-                        <i class="fas fa-medal"></i>
-                    </div>
-                    <div class="card-image">
-                        <img src="https://images.pexels.com/photos/5427857/pexels-photo-5427857.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Prépas probatoire">
-                    </div>
-                    <div class="card-content">
-                        <h3>Prépas Probatoire</h3>
-                        <p>Préparation intensive pour réussir brillamment le probatoire</p>
-                        <ul class="card-features">
-                            <li><i class="fas fa-check"></i> Toutes les matières</li>
-                            <li><i class="fas fa-check"></i> Méthodes éprouvées</li>
-                            <li><i class="fas fa-check"></i> Résultats garantis</li>
-                        </ul>
-                        <div class="card-cta">
-                            <span>Découvrir <i class="fas fa-arrow-right"></i></span>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
@@ -161,27 +138,35 @@
                     <h3>Résultats Probants</h3>
                     <p>Un taux de réussite élevé grâce à nos méthodes éprouvées et notre expertise</p>
                 </div>
-               
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Horaires Flexibles</h3>
+                    <p>Des créneaux adaptés à votre emploi du temps pour optimiser votre apprentissage</p>
+                </div>
             </div>
         </div>
+    </section>
+
+    <section>
         <div class="chatbot-icon" id="chatbotBtn">💬</div>
 
-  <!-- Iframe du chatbot -->
-  <iframe class="chatbot-frame" id="chatbotFrame" src="https://simplex-saas-f6fuacd2hjgeedg5.eastus-01.azurewebsites.net/pages/iframe-chat/9710faf8-2e44-42b3-8096-b2edbc1655f9"></iframe>
+        <!-- Iframe du chatbot -->
+        <iframe class="chatbot-frame" id="chatbotFrame" src="https://simplex-saas-f6fuacd2hjgeedg5.eastus-01.azurewebsites.net/pages/iframe-chat/9710faf8-2e44-42b3-8096-b2edbc1655f9"></iframe>
 
-  <script>
-    const btn = document.getElementById("chatbotBtn");
-    const frame = document.getElementById("chatbotFrame");
+        <script>
+          const btn = document.getElementById("chatbotBtn");
+          const frame = document.getElementById("chatbotFrame");
 
-    btn.addEventListener("click", () => {
-      if (frame.style.display === "none" || frame.style.display === "") {
-        frame.style.display = "block"; // ouvrir
-      } else {
-        frame.style.display = "none";  // fermer
-      }
-    });
-  </script>
-
+          btn.addEventListener("click", () => {
+            if (frame.style.display === "none" || frame.style.display === "") {
+              frame.style.display = "block"; // ouvrir
+            } else {
+            frame.style.display = "none";  // fermer
+           }
+          });
+        </script>
     </section>
 
     <!-- Footer / Contact -->
@@ -222,6 +207,5 @@
     </footer>
 
     <script src="script.js"></script>
-   
 </body>
 </html>

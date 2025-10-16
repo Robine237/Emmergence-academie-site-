@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cours de Répétition - Emergence Académique</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="icone.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
@@ -24,9 +25,7 @@
                 <li class="nav-item">
                     <a href="cours-repetition.html" class="nav-link active">Cours de répétition</a>
                 </li>
-                <li class="nav-item">
-                    <a href="prepas-probatoire.html" class="nav-link">Prépas probatoire</a>
-                </li>
+                
                 <li class="nav-item">
                     <a href="contact.html" class="nav-link">Nous contacter</a>
                 </li>
@@ -63,7 +62,7 @@
             <section class="cours-section">
                 <div class="cours-header">
                     <div class="cours-image">
-                        <img src="https://images.pexels.com/photos/5212345/pexels-photo-5212345.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Cours en groupe">
+                        <img src="Image/WhatsApp Image 2025-09-24 at 18.06.47.jpeg" alt="Cours en groupe">
                     </div>
                     <div class="cours-title">
                         <h2><i class="fas fa-users"></i> Cours en Groupe</h2>
@@ -133,7 +132,7 @@
             <section class="cours-section">
                 <div class="cours-header">
                     <div class="cours-image">
-                        <img src="https://images.pexels.com/photos/4145153/pexels-photo-4145153.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Cours à domicile">
+                        <img src="Image/télécharger.webp" alt="Cours à domicile">
                     </div>
                     <div class="cours-title">
                         <h2><i class="fas fa-home"></i> Cours à Domicile</h2>
@@ -198,42 +197,7 @@
                 </div>
             </section>
 
-            <!-- Méthodes pédagogiques -->
-            <section class="methodes-section">
-                <div class="container">
-                    <h2 class="section-title">Nos Méthodes Pédagogiques</h2>
-                    <div class="methodes-grid">
-                        <div class="methode-card">
-                            <div class="methode-icon">
-                                <i class="fas fa-search"></i>
-                            </div>
-                            <h3>Diagnostic Initial</h3>
-                            <p>Évaluation des acquis et identification des lacunes pour un programme personnalisé</p>
-                        </div>
-                        <div class="methode-card">
-                            <div class="methode-icon">
-                                <i class="fas fa-target"></i>
-                            </div>
-                            <h3>Objectifs Clairs</h3>
-                            <p>Définition d'objectifs précis et mesurables avec un plan de progression adapté</p>
-                        </div>
-                        <div class="methode-card">
-                            <div class="methode-icon">
-                                <i class="fas fa-lightbulb"></i>
-                            </div>
-                            <h3>Pédagogie Active</h3>
-                            <p>Méthodes interactives et participatives pour un apprentissage dynamique</p>
-                        </div>
-                        <div class="methode-card">
-                            <div class="methode-icon">
-                                <i class="fas fa-chart-line"></i>
-                            </div>
-                            <h3>Suivi Régulier</h3>
-                            <p>Évaluations périodiques et ajustement de la méthode selon les progrès</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
+            
 
             <!-- CTA Section -->
             <section class="cta-section">
@@ -250,7 +214,28 @@
                     </div>
                 </div>
             </section>
+
         </div>
+
+        <section>
+                <div class="chatbot-icon" id="chatbotBtn">💬</div>
+
+                <!-- Iframe du chatbot -->
+                <iframe class="chatbot-frame" id="chatbotFrame" src="https://simplex-saas-f6fuacd2hjgeedg5.eastus-01.azurewebsites.net/pages/iframe-chat/9710faf8-2e44-42b3-8096-b2edbc1655f9"></iframe>
+
+                <script>
+                  const btn = document.getElementById("chatbotBtn");
+                  const frame = document.getElementById("chatbotFrame");
+
+                  btn.addEventListener("click", () => {
+                    if (frame.style.display === "none" || frame.style.display === "") {
+                  frame.style.display = "block"; // ouvrir
+                    } else {
+                    frame.style.display = "none";  // fermer
+                   }
+                  });
+                </script>
+            </section>
     </main>
 
     <!-- Footer -->
